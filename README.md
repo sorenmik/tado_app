@@ -7,6 +7,12 @@ tado's web API; there is no server of our own.
 - **Schedules**: Normal (the usual week) and Home (holidays and other days at home) for each room.
 - **Setup**: presets, away temperatures, open window, request quota, log.
 
+| Rooms | Schedules | Presets |
+| --- | --- | --- |
+| <img src="docs/screenshots/rooms.png" width="270" alt="All rooms with a temperature slider each; the bedroom is off because its window is open"> | <img src="docs/screenshots/schedules.png" width="270" alt="The living room's weekday schedule, with a temperature for each part of the day"> | <img src="docs/screenshots/presets.png" width="270" alt="A preset called Evening with a temperature for each room"> |
+
+The screenshots show the made-up home in `tools/mock-tado`.
+
 ## Build
 
 ```powershell
