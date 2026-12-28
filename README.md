@@ -14,6 +14,9 @@ tado's web API; there is no server of our own.
 .\build.ps1 -Install   # also installs on the phone connected by USB
 ```
 
+On Linux or in Git Bash: `./build.sh`, with `--install` and `--mock`. What it needs on Linux is listed at the top
+of the file.
+
 The APK is signed with this PC's debug key (`~\.android\debug.keystore`). Android only accepts updates signed with
 the same key, so keep that file.
 
